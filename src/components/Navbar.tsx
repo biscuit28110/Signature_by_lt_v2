@@ -50,7 +50,7 @@ export default function Navbar() {
       <nav
         className={`fixed left-0 right-0 top-0 z-50 w-full transition-colors duration-500 ${navbarBackground}`}
       >
-        <div className="relative mx-auto flex h-20 w-full max-w-6xl items-center px-4 md:h-24 md:px-8">
+        <div className="relative mx-auto flex h-20 w-full max-w-6xl items-center px-4 md:h-28 md:px-8">
           {/* Menu burger en façade */}
           <div className="absolute left-4 top-1/2 -translate-y-1/2 md:left-0 md:top-[60%]">
             <button
@@ -66,7 +66,7 @@ export default function Navbar() {
           </div>
 
           {/* Logo centré */}
-          <div className="absolute left-1/2 top-1/2 flex -translate-x-1/2 -translate-y-1/2 md:top-[58%]">
+          <div className="absolute left-1/2 top-1/2 flex -translate-x-1/2 -translate-y-1/2 md:top-[48%]">
             <Link href="/" aria-label="Retour à l'accueil" className="inline-flex items-center">
               <LogoNavbar />
             </Link>
